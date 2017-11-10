@@ -1,1 +1,1 @@
-<a href="http://www.codecogs.com/eqnedit.php?latex=\frac{a}{b}&space;\sum\bigcup\sum{\int_0^{\infty}f(x)&space;dx}" target="_blank"><img src="http://latex.codecogs.com/gif.latex?\frac{a}{b}&space;\sum\bigcup\sum{\int_0^{\infty}f(x)&space;dx}" title="\frac{a}{b} \sum\bigcup\sum{\int_0^{\infty}f(x) dx}" /></a>
+[](http://www.codecogs.com/eqnedit.php?latex=\frac{a}{b}&space;\sum\bigcup\sum{\int_0^{\infty}f(x)&space;dx})
