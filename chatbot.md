@@ -10,6 +10,7 @@
 
 ## Node.js
 
+* [做個 Line Bot 來玩玩](https://blog.ivanwei.co/2017/01/02/2017-01-02-use-line-messaging-api/)
 * https://github.com/ddsky/chatbot
 * https://github.com/remixz/messenger-bot
 * https://developers.facebook.com/docs/messenger-platform/getting-started/quick-start
