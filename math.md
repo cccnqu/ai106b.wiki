@@ -1,1 +1,1 @@
-[](http://www.codecogs.com/eqnedit.php?latex=\frac{a}{b}&space;\sum\bigcup\sum{\int_0^{\infty}f(x)&space;dx})
+![](http://www.codecogs.com/eqnedit.php?latex=\frac{a}{b}&space;\sum\bigcup\sum{\int_0^{\infty}f(x)&space;dx})
