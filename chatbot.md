@@ -1,5 +1,10 @@
 # ChatBot
 
+## facebook
+* [如何為Facebook粉專加上Chatbot：不花一毛錢也可以做聊天機器人](https://newbieboss.com/how-to-set-up-facebook-chatbot/)
+
+## Node.js
+
 * https://github.com/ddsky/chatbot
 * https://github.com/remixz/messenger-bot
 * https://developers.facebook.com/docs/messenger-platform/getting-started/quick-start
