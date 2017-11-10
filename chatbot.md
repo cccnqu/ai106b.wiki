@@ -11,6 +11,9 @@
 ## Node.js
 
 * [做個 Line Bot 來玩玩](https://blog.ivanwei.co/2017/01/02/2017-01-02-use-line-messaging-api/)
+* [FACEBOOK MESSENGER 聊天機器人 API 環境建置 教學](http://animabeautifullife.blogspot.tw/2016/06/facebook-messenger-api.html)
+* [Next generation: facebook 聊天機器人](http://jazzlion.github.io/2016/07/07/Next-generation-facebook-bot/)
+* [Facebook Messenger Platform 聊天機器人 教學](https://sls.weco.net/node/25752)
 * https://github.com/ddsky/chatbot
 * https://github.com/remixz/messenger-bot
 * https://developers.facebook.com/docs/messenger-platform/getting-started/quick-start
