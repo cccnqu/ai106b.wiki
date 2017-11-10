@@ -1,5 +1,7 @@
 # ChatBot
 
+* [利用 Wit.ai 讓你的 Messenger Bot 更聰明！](http://blog.techbridge.cc/2016/07/02/ChatBot-with-Wit/)
+* [一次看懂Chatbot聊天機器人可以怎麼玩？](http://p.udn.com.tw/upf/newmedia/2017_data/20170531_chatbot/index.html)
 * https://www.facebook.com/groups/chatbot.tw/
   * Chatbot Developers Taiwan
 
