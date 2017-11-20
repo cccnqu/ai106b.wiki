@@ -5,6 +5,10 @@
 * https://www.facebook.com/groups/chatbot.tw/
   * Chatbot Developers Taiwan
 
+## Microsoft Bot Framework
+
+* [【Node.js】建立Bot機器人](https://ithelp.ithome.com.tw/articles/10189210)
+
 ## facebook
 * [文件/Messenger 平台/新手指南/快速入門](https://developers.facebook.com/docs/messenger-platform/getting-started/quick-start)
 * [如何為Facebook粉專加上Chatbot：不花一毛錢也可以做聊天機器人](https://newbieboss.com/how-to-set-up-facebook-chatbot/)
