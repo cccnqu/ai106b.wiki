@@ -7,7 +7,7 @@
 
 ## Microsoft Bot Framework
 
-* [GitBook: Microsoft Bot Framework 實戰: 使用 Node.js](https://ericsk.gitbooks.io/mastering-microsoft-bot-framework-using-node-js/content/)
+* [GitBook: Microsoft Bot Framework 實戰: 使用 Node.js](https://ericsk.gitbooks.io/mastering-microsoft-bot-framework-using-node-js/content/) (讚！)
 * [Microsoft Docs/Bot Framework](https://docs.microsoft.com/en-us/bot-framework/overview-introduction-bot-framework)
 * [Microsoft Bot Framework - 隨時隨地都能使用 Bot Framework 存取應用程式資料](https://msdn.microsoft.com/zh-tw/magazine/mt790202.aspx)
 * [微軟Bot Framework大更新，LUIS語意理解服務開始支援多人開發模式](https://www.ithome.com.tw/news/114127)
