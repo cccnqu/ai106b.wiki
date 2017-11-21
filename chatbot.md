@@ -1,5 +1,9 @@
 # ChatBot
 
+* [HOWARD的學習之路: FB MESSENGER BOT初試](https://howardchangblog.wordpress.com/2016/12/22/fb-messenger-bot%E5%88%9D%E8%A9%A6/) (其他都失敗，只有這篇是成功的！)
+  * 這篇文章中執行 node app.js 會失敗，必須改用按鈕 run 才行。
+
+## 簡介
 * [利用 Wit.ai 讓你的 Messenger Bot 更聰明！](http://blog.techbridge.cc/2016/07/02/ChatBot-with-Wit/)
 * [一次看懂Chatbot聊天機器人可以怎麼玩？](http://p.udn.com.tw/upf/newmedia/2017_data/20170531_chatbot/index.html)
 * https://www.facebook.com/groups/chatbot.tw/
