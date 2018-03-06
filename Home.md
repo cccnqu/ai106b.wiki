@@ -2,6 +2,7 @@
 
 ## 教材
 
+* 陳鍾誠 -- https://mdbookspace.com/view/ai/
 * 周莫烦 -- https://www.youtube.com/user/MorvanZhou
 * https://youtu.be/z-EtmaFJieY
   * Machine Learning & Artificial Intelligence: Crash Course Computer Science #34
