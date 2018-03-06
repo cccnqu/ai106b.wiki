@@ -9,6 +9,10 @@
 * https://www.facebook.com/groups/chatbot.tw/
   * Chatbot Developers Taiwan
 
+## Hubot
+
+* [Hubot 聊天機器人簡單架設教學](https://npes87184.github.io/%E7%A0%94%E7%A9%B6%E9%9B%9C%E8%A8%98/2016/07/08/hubotExample.html)
+
 ## Microsoft Bot Framework
 
 * [GitBook: Microsoft Bot Framework 實戰: 使用 Node.js](https://ericsk.gitbooks.io/mastering-microsoft-bot-framework-using-node-js/content/) (讚！)
