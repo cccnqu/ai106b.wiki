@@ -3,6 +3,8 @@
 ## 教材
 
 * 周莫烦 -- https://www.youtube.com/user/MorvanZhou
+* https://youtu.be/z-EtmaFJieY
+  * Machine Learning & Artificial Intelligence: Crash Course Computer Science #34
 
 <!--
 ![equation](http://latex.codecogs.com/gif.latex?\int_0^{\infty}f(x)dx)
