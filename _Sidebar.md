@@ -1,4 +1,7 @@
 * [人工智慧](ai)
+* [自然語言](nlp)
+* [深度學習](deep_learning)
+* [機器學習](machine_learning)
 * [交談機器人](chatbot)
 * [影片](video)
 * [數學](math)
