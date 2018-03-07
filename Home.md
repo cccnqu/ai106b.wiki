@@ -4,6 +4,7 @@
 
 * 陳鍾誠 -- https://mdbookspace.com/view/ai/
 * 周莫烦 -- https://www.youtube.com/user/MorvanZhou
+  * [很好的機器學習課程](https://www.youtube.com/user/MorvanZhou/playlists)
 * https://youtu.be/z-EtmaFJieY
   * Machine Learning & Artificial Intelligence: Crash Course Computer Science #34
 
