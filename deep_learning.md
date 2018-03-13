@@ -9,3 +9,4 @@
 * The GAN Zoo
   * https://deephunt.in/the-gan-zoo-79597dc8c347
   * https://github.com/hindupuravinash/the-gan-zoo
+  * https://affinelayer.com/pixsrv/
