@@ -24,8 +24,6 @@
 
 GAN 大幅減少訓練深度學習演算法所需的資料量，解決了這個問題，且提供一套訓練深度學習演算法的獨特方法，也就是從現有資料建立加上標籤的資料（在多數情況下就是影像）。
 
-
-
 * [教電腦畫畫：初心者的生成式對抗網路(GAN)入門筆記（TensorFlow + Python3）](https://medium.com/@gau820827/%E6%95%99%E9%9B%BB%E8%85%A6%E7%95%AB%E7%95%AB-%E5%88%9D%E5%BF%83%E8%80%85%E7%9A%84%E7%94%9F%E6%88%90%E5%BC%8F%E5%B0%8D%E6%8A%97%E7%B6%B2%E8%B7%AF-gan-%E5%85%A5%E9%96%80%E7%AD%86%E8%A8%98-tensorflow-python3-dfad71662952)
 
 在GAN裡面會有兩個導航方向，一個是讓偵探(discriminator)往柯南的方向移動，另一個是讓工匠(generator)往魯班的方向移動。
@@ -35,6 +33,7 @@ GAN 大幅減少訓練深度學習演算法所需的資料量，解決了這個�
   * 讓假圖分數和假值(0)差別最小化
 * 工匠（generator）也是一樣的邏輯，只是換成讓假圖分數和1差別最小化：提高偵探對假圖的分數。
 
+* [莫烦 : 生成对抗网络 (GAN)](https://morvanzhou.github.io/tutorials/machine-learning/ML-intro/2-6-GAN/)
 
 * [何謂生成對抗網路? 聽聽頂尖研究員怎麼說](https://blogs.nvidia.com.tw/2017/05/generative-adversarial-network/)
 * [29 歲就做出近 20 年最重要 AI 突破，賦予電腦想像力的男人 Ian Goodfellow](https://buzzorange.com/techorange/2018/03/12/google-super-intern/) -- 生成對抗網路 GAN 的發明人
