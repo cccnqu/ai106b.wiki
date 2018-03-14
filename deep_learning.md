@@ -46,6 +46,11 @@ GAN 大幅減少訓練深度學習演算法所需的資料量，解決了這個�
   * https://github.com/hindupuravinash/the-gan-zoo
   * https://affinelayer.com/pixsrv/
 
+有人說 GAN 不過就是 Monte Carlo 中的 Reject Sampling ...
+
+是有點相近的感覺，但又差很大 ...
+
+* [Gaolei's Blog: 拒绝采样（reject sampling)的简单认识](http://gaolei786.github.io/statistics/reject.html)
 
 ## 參考文獻
 
