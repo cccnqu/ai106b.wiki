@@ -1,8 +1,13 @@
 ## 主題
 * [人工智慧](ai)
 * [優化算法](optimize)
-* [自然語言](nlp)
 * [神經網路](neural)
+* [圖形搜尋](search)
+* [電腦下棋](chess)
+* [邏輯推論](logic)
+* [自然語言](nlp)
+* [科學計算](scientific)
+* [影像處理](image)
 * [機器學習](machine_learning)
 * [深度學習](deep_learning)
 
