@@ -18,8 +18,6 @@
 
 ## GAN -- 生成對抗網路
 
-* JavaScript 範例 -- https://transcranial.github.io/keras-js/#/mnist-acgan
-
 生成對抗網路 = 警察 vs. 偽造者
 
 研究人員並非訓練單一神經網路，而是訓練兩個相互競爭的神經網路。繼續以貓咪為例，生成器網路試著創作出看起來像真貓的假貓圖片，而判別器網路則是檢視貓咪圖片並試著判斷真假。
@@ -36,6 +34,30 @@ GAN 大幅減少訓練深度學習演算法所需的資料量，解決了這個�
   * 讓真圖分數和真值(1)差別最小化
   * 讓假圖分數和假值(0)差別最小化
 * 工匠（generator）也是一樣的邏輯，只是換成讓假圖分數和1差別最小化：提高偵探對假圖的分數。
+
+* JavaScript 範例 -- https://transcranial.github.io/keras-js/#/mnist-acgan
+  * https://github.com/transcranial/keras-js/blob/master/demos/src/components/models/MnistAcgan.vue
+
+```
+    createNoise() {
+      const latentSize = 100
+      const noiseVector = []
+      for (let i = 0; i < latentSize; i++) {
+        // uniform random between -1 and 1
+        noiseVector.push(2 * Math.random() - 1)
+      }
+      this.noiseVector = noiseVector
+    },
+    async runModel() {
+      const inputData = {
+        input_2: new Float32Array(this.noiseVector),
+        input_3: new Float32Array([this.digit])
+      }
+      const outputData = await this.model.predict(inputData)
+      this.output = outputData['conv2d_7']
+      this.drawOutput()
+    },
+```
 
 * [莫烦 : 生成对抗网络 (GAN)](https://morvanzhou.github.io/tutorials/machine-learning/ML-intro/2-6-GAN/)
 
