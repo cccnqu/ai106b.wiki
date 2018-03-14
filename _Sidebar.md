@@ -1,5 +1,4 @@
 ## 主題
-* [課程首頁](Home)
 * [人工智慧](ai)
 * [優化算法](optimize)
 * [自然語言](nlp)
@@ -8,6 +7,7 @@
 * [深度學習](deep_learning)
 
 ## 參考
+* [首頁](Home)
 * [影片](video)
 * [數學](math)
 * [參考](reference)
