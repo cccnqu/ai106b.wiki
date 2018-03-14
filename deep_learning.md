@@ -1,12 +1,14 @@
 # 主題：深度學習
 
-* [2018 iT 邦幫忙鐵人賽 -- 神經網路與深度學習 (使用 Keras)](https://ithelp.ithome.com.tw/users/20001976/ironman/1395?page=1)
-
 ## 影片
 
 * [周莫烦 YouTube : 秒懂神经网络（系列）](https://www.youtube.com/watch?v=lAaCeiqE6CE&list=PLXO45tsB95cJ0U2DKySDmhRqQI9IaGxck) -- 共約 20 集，每集約5分鐘
   * [什么是卷积神经网络 CNN (深度学习)? ](https://www.youtube.com/watch?v=hMIZ85t9r9A&index=5&list=PLXO45tsB95cJ0U2DKySDmhRqQI9IaGxck)
   * 還有 RNN, LSTM, AutoEncoder, GAN
+
+## 實作
+
+* [2018 iT 邦幫忙鐵人賽 -- 神經網路與深度學習 (使用 Keras)](https://ithelp.ithome.com.tw/users/20001976/ironman/1395?page=1)
 
 ## 書籍
 * http://www.deeplearningbook.org/
