@@ -79,6 +79,7 @@ GAN 大幅減少訓練深度學習演算法所需的資料量，解決了這個�
   * https://deephunt.in/the-gan-zoo-79597dc8c347
   * https://github.com/hindupuravinash/the-gan-zoo
   * https://affinelayer.com/pixsrv/
+* [Generative Adversarial Networks (GANs) -- Ian Goodfellow, OpenAI Research Scientist (PDF)](http://www.iangoodfellow.com/slides/2016-12-04-NIPS.pdf)
 
 有人說 GAN 不過就是 Monte Carlo 中的 Reject Sampling ...
 
