@@ -1,5 +1,7 @@
 # 主題：深度學習
 
+* [2018 iT 邦幫忙鐵人賽 -- 神經網路與深度學習 (使用 Keras)](https://ithelp.ithome.com.tw/users/20001976/ironman/1395?page=1)
+
 ## 影片
 
 * [周莫烦 YouTube : 秒懂神经网络（系列）](https://www.youtube.com/watch?v=lAaCeiqE6CE&list=PLXO45tsB95cJ0U2DKySDmhRqQI9IaGxck) -- 共約 20 集，每集約5分鐘
@@ -66,6 +68,7 @@ GAN 大幅減少訓練深度學習演算法所需的資料量，解決了這個�
     }
 ```
 
+* [Day 28：小學生談『生成對抗網路』(Generative Adversarial Network，GAN）](https://ithelp.ithome.com.tw/articles/10196257)
 * [莫烦 : 生成对抗网络 (GAN)](https://morvanzhou.github.io/tutorials/machine-learning/ML-intro/2-6-GAN/)
 
 * [何謂生成對抗網路? 聽聽頂尖研究員怎麼說](https://blogs.nvidia.com.tw/2017/05/generative-adversarial-network/)
