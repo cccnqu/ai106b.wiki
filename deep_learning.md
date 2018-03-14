@@ -38,7 +38,7 @@ GAN 大幅減少訓練深度學習演算法所需的資料量，解決了這個�
 * JavaScript 範例 -- https://transcranial.github.io/keras-js/#/mnist-acgan
   * https://github.com/transcranial/keras-js/blob/master/demos/src/components/models/MnistAcgan.vue
 
-```
+```js
     createNoise() {
       const latentSize = 100
       const noiseVector = []
