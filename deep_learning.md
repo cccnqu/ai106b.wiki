@@ -57,6 +57,13 @@ GAN 大幅減少訓練深度學習演算法所需的資料量，解決了這個�
       this.output = outputData['conv2d_7']
       this.drawOutput()
     },
+...
+    onGenerateNewNoise() {
+      if (this.modelLoading || this.modelInitializing) return
+      this.createNoise()
+      this.runModel()
+      this.drawNoise()
+    }
 ```
 
 * [莫烦 : 生成对抗网络 (GAN)](https://morvanzhou.github.io/tutorials/machine-learning/ML-intro/2-6-GAN/)
