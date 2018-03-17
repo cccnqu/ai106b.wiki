@@ -8,3 +8,12 @@
 
 * [机器学习原来这么有趣！第五章：Google 翻译背后的黑科技：神经网络和序列到序列学习](https://zhuanlan.zhihu.com/p/24590838)
 * [Deep Recurrent Nets character generation demo](https://cs.stanford.edu/people/karpathy/recurrentjs/)
+
+## 機器翻譯
+
+* https://translator.microsoft.com/neural/
+  * [機翻大突破！微軟中英新聞翻譯達人類水平](https://www.inside.com.tw/2018/03/15/microsoft-ai-can-translate-chinese-as-well-as-a-human) (這標題太誇張了 ...)
+
+## 參考文獻
+
+
