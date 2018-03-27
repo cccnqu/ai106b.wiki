@@ -5,6 +5,10 @@
 * [周莫烦 YouTube : 秒懂神经网络（系列）](https://www.youtube.com/watch?v=lAaCeiqE6CE&list=PLXO45tsB95cJ0U2DKySDmhRqQI9IaGxck) -- 共約 20 集，每集約5分鐘
   * [什么是卷积神经网络 CNN (深度学习)? ](https://www.youtube.com/watch?v=hMIZ85t9r9A&index=5&list=PLXO45tsB95cJ0U2DKySDmhRqQI9IaGxck)
   * 還有 RNN, LSTM, AutoEncoder, GAN
+* [用十分鐘開始理解深度學習技術 (從 dnn.js 專案出發)](https://www.slideshare.net/ccckmit/ss-69541278)
+  * [深度學習的捲積神經網路 -- ( 使用 ConvNetJS 套件在 node.js 中實作 )](https://www.slideshare.net/ccckmit/javascript-nodejs)
+  * [深度學習的RNN/LSTM循環神經網路 (使用node.js的neataptic套件實作)](https://www.slideshare.net/ccckmit/rnn-lstm-77568016)
+  * [深度學習的機器翻譯技術 (使用node.js的neataptic套件實作)](https://www.slideshare.net/ccckmit/nodejsneataptic)
 
 ## 實作
 
