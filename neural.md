@@ -39,8 +39,8 @@ var multiplyGate = function(){ };
 multiplyGate.prototype = {
   forward: function(u0, u1) {
     // store pointers to input Units u0 and u1 and output unit utop
-    this.u0 = u0; 
-    this.u1 = u1; 
+    this.u0 = u0;  // u0 = a
+    this.u1 = u1;  // u1 = b
     this.utop = new Unit(u0.value * u1.value, 0.0);
     return this.utop;
   },
@@ -48,8 +48,8 @@ multiplyGate.prototype = {
     // take the gradient in output unit and chain it with the
     // local gradients, which we derived for multiply gate before
     // then write those gradients to those Units.
-    this.u0.grad += this.u1.value * this.utop.grad;
-    this.u1.grad += this.u0.value * this.utop.grad;
+    this.u0.grad += this.u1.value * this.utop.grad; // da = b * dx
+    this.u1.grad += this.u0.value * this.utop.grad; // db = a * dx
   }
 }
 ```
