@@ -7,7 +7,7 @@
   * [人工智慧 -- 實作：單層感知器 (Perceptron)](https://mdbookspace.com/view/ai/perceptron.md)
   * [人工智慧 -- 實作：多層感知器與反傳遞演算法](https://mdbookspace.com/view/ai/backprop.md)
   * [Andrej Karpathy blog -- Hacker's guide to Neural Networks](http://karpathy.github.io/neuralnets/)
-  * [十分鐘系列 -- 專為程式人寫的神經網路導論 (以反傳遞演算法為入門磚) (Slideshare)](https://www.slideshare.net/ccckmit/ss-77490577)
+  * [十分鐘系列 -- 專為程式人寫的神經網路導論 (以反傳遞演算法為入門磚) (Slideshare)](https://www.slideshare.net/ccckmit/ss-92157430)
 
 
 ## 理論基礎
