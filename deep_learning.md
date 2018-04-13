@@ -16,6 +16,7 @@
 * [2018 iT 邦幫忙鐵人賽 -- 神經網路與深度學習 (使用 Keras)](https://ithelp.ithome.com.tw/users/20001976/ironman/1395?page=1)
 
 ## 書籍
+* [資料科學・機器・人](https://legacy.gitbook.com/book/mcknote/brohrer/details) (讚!)
 * http://www.deeplearningbook.org/
 * https://github.com/exacity/deeplearningbook-chinese
 
