@@ -28,6 +28,8 @@
 
 ## RNN -- 循環神經網路
 
+RNN 的訓練要用 BPTT (Back Propagation Through Time)
+
 * [周莫烦:什么是循环神经网络 RNN (深度学习)? What is Recurrent Neural Networks (deep learning)?](https://www.youtube.com/watch?v=EEtf4kNsk7Q&t=18s)
   * [什么是 LSTM RNN 循环神经网络 (深度学习)? What is LSTM in RNN (deep learning)?](https://morvanzhou.github.io/tutorials/machine-learning/ML-intro/2-4-LSTM/)
 * [李宏毅 - ML Lecture 21-1: Recurrent Neural Network (Part I)](https://youtu.be/xCGidAeyS4M?t=24m17s)
