@@ -29,7 +29,9 @@
 ## RNN -- 循環神經網路
 
 * [周莫烦:什么是循环神经网络 RNN (深度学习)? What is Recurrent Neural Networks (deep learning)?](https://www.youtube.com/watch?v=EEtf4kNsk7Q&t=18s)
-* [周莫烦:什么是 LSTM RNN 循环神经网络 (深度学习)? What is LSTM in RNN (deep learning)?](https://morvanzhou.github.io/tutorials/machine-learning/ML-intro/2-4-LSTM/)
+  * [什么是 LSTM RNN 循环神经网络 (深度学习)? What is LSTM in RNN (deep learning)?](https://morvanzhou.github.io/tutorials/machine-learning/ML-intro/2-4-LSTM/)
+* [李宏毅 - ML Lecture 21-1: Recurrent Neural Network (Part I)](https://youtu.be/xCGidAeyS4M?t=24m17s)
+  * [ML Lecture 21-2: Recurrent Neural Network (Part II)](https://www.youtube.com/watch?v=rTqmWlnwz_0&list=PLJV_el3uVTsPy9oCRY30oBPNLCo89yu49&index=31)
 
 ## GAN -- 生成對抗網路
 
