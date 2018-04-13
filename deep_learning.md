@@ -28,7 +28,8 @@
 
 ## RNN -- 循環神經網路
 
-RNN 的訓練要用 BPTT (Back Propagation Through Time)
+1. RNN 的訓練要用 BPTT (Back Propagation Through Time)
+2. 學習的時候要做 Clipping ，限制梯度範圍，這樣才不會一下飛出去！(導致 NaN : Not a Number 發生)
 
 * [周莫烦:什么是循环神经网络 RNN (深度学习)? What is Recurrent Neural Networks (deep learning)?](https://www.youtube.com/watch?v=EEtf4kNsk7Q&t=18s)
   * [什么是 LSTM RNN 循环神经网络 (深度学习)? What is LSTM in RNN (deep learning)?](https://morvanzhou.github.io/tutorials/machine-learning/ML-intro/2-4-LSTM/)
