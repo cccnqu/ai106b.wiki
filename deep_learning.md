@@ -45,6 +45,7 @@
 2. Discriminator : 對樣本打分數 (圖片 => 數值)
 
 * [李宏毅 -- GAN Lecture](https://www.youtube.com/watch?v=G0dZc-8yIjE&list=PLJV_el3uVTsMd2G9ZjcpJn1YfnM9wVOBf)
+  * 目前看到： https://youtu.be/G0dZc-8yIjE?t=27m47s
 * [周莫烦:生成对抗网络 (GAN)](https://morvanzhou.github.io/tutorials/machine-learning/ML-intro/2-6-GAN/)
 * Image-to-Image Demo -- https://affinelayer.com/pixsrv/
 * https://transcranial.github.io/keras-js/#/mnist-acgan
