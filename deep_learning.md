@@ -39,11 +39,17 @@
 
 ## GAN -- 生成對抗網路
 
+實作注意：
+ 
+1. Generator : 用 vector 產生樣本 (向量 => 圖片)
+2. Discriminator : 對樣本打分數 (圖片 => 數值)
+
 * [李宏毅 -- GAN Lecture](https://www.youtube.com/watch?v=G0dZc-8yIjE&list=PLJV_el3uVTsMd2G9ZjcpJn1YfnM9wVOBf)
 * [周莫烦:生成对抗网络 (GAN)](https://morvanzhou.github.io/tutorials/machine-learning/ML-intro/2-6-GAN/)
 * Image-to-Image Demo -- https://affinelayer.com/pixsrv/
 * https://transcranial.github.io/keras-js/#/mnist-acgan
 * https://github.com/reiinakano/gan-playground
+* https://github.com/mattya/chainer-DCGAN
 
 生成對抗網路 = 警察 vs. 偽造者
 
