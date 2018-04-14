@@ -39,6 +39,12 @@
 
 ## GAN -- 生成對抗網路
 
+* [李宏毅 -- GAN Lecture](https://www.youtube.com/watch?v=G0dZc-8yIjE&list=PLJV_el3uVTsMd2G9ZjcpJn1YfnM9wVOBf)
+* [周莫烦:生成对抗网络 (GAN)](https://morvanzhou.github.io/tutorials/machine-learning/ML-intro/2-6-GAN/)
+* Image-to-Image Demo -- https://affinelayer.com/pixsrv/
+* https://transcranial.github.io/keras-js/#/mnist-acgan
+* https://github.com/reiinakano/gan-playground
+
 生成對抗網路 = 警察 vs. 偽造者
 
 研究人員並非訓練單一神經網路，而是訓練兩個相互競爭的神經網路。繼續以貓咪為例，生成器網路試著創作出看起來像真貓的假貓圖片，而判別器網路則是檢視貓咪圖片並試著判斷真假。
