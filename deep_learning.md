@@ -62,7 +62,11 @@
   * Generator 用 random 產生的雜訊圖片，通常可以用來當第一版《不夠好的圖片》
   * Generator 用 x' = arg max_x D(x) 產生更好的 x' ，這些 x' 就成為第 k+1 版的《不夠好的圖片》
   * Discriminator 持續用更好的 generator 結果來強化自己的辨識能力！
+3. Generator 接 Discriminator 形成一個兩倍大的網路，Generator 的輸出是一張圖片， Discriminator 的輸出是一個好壞值。
+  * Generator 優化讓目前 Discriminator Dt() 所得到的分數值，優化完之後:
+  * Discriminator 將正確影像輸出值設為 1，Generator 產生的影像輸出值設為 0，然後進行學習，之後產生下一輪的 Dt+1()。
 
+相關文件
 
 * [周莫烦:生成对抗网络 (GAN)](https://morvanzhou.github.io/tutorials/machine-learning/ML-intro/2-6-GAN/)
 * Image-to-Image Demo -- https://affinelayer.com/pixsrv/
