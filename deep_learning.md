@@ -59,9 +59,9 @@
   * 兩個字母 1 的向量 v1, v2, 一個左斜，一個右斜，但 0.5 v1 + 0.5 v2 並不會產生不傾斜的 1。
   * 解決辦法可用 Variational Auto-Encoder，在訓練時就加入雜訊，訓練出容錯的 Encoder。
 2. Discriminator : 只有好的圖片是不夠的，也要有《不夠好的圖片》。
-  * 用 random 產生的雜訊圖片，通常可以用來當第一版《不夠好的圖片》
-  * 用 x' = arg max_x D(x) 產生更好的 x' ，這些 x' 就成為第 k+1 版的《不夠好的圖片》
-  * 迭代 ...
+  * Generator 用 random 產生的雜訊圖片，通常可以用來當第一版《不夠好的圖片》
+  * Generator 用 x' = arg max_x D(x) 產生更好的 x' ，這些 x' 就成為第 k+1 版的《不夠好的圖片》
+  * Discriminator 持續用更好的 generator 結果來強化自己的辨識能力！
 
 
 * [周莫烦:生成对抗网络 (GAN)](https://morvanzhou.github.io/tutorials/machine-learning/ML-intro/2-6-GAN/)
