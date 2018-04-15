@@ -44,6 +44,12 @@
 1. Generator : 用 vector 產生樣本 (向量 => 圖片)
 2. Discriminator : 對樣本打分數 (圖片 => 數值)
 
+概念：
+
+1. Generator : Bottom-Up
+2. Discriminator : Top-Down
+
+
 * [李宏毅 -- GAN Lecture](https://www.youtube.com/watch?v=G0dZc-8yIjE&list=PLJV_el3uVTsMd2G9ZjcpJn1YfnM9wVOBf)
   * 目前看到： https://youtu.be/G0dZc-8yIjE?t=27m47s
 * [周莫烦:生成对抗网络 (GAN)](https://morvanzhou.github.io/tutorials/machine-learning/ML-intro/2-6-GAN/)
