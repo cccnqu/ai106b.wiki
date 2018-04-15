@@ -52,6 +52,7 @@
 實作:
 
 1. Generator : 每張圖片賦予一個 vector (先 learn a Auto-Encoder)，然後再開始 GAN 的學習。
+  * Learn a Auto-Encoder : 圖 1 => (Encoder) => vector => (Decoder) => 圖 2 (圖 2 要盡可能和圖 1 一樣) 
 
 
 * [李宏毅 -- GAN Lecture](https://www.youtube.com/watch?v=G0dZc-8yIjE&list=PLJV_el3uVTsMd2G9ZjcpJn1YfnM9wVOBf)
