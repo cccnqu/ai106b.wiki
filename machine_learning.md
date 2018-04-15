@@ -1,5 +1,9 @@
 # 機器學習
 
+1. Regression : output a scalar
+2. Classification : output a class
+3. Structured Learning : output a sequence, matrix, graph, tree ....
+
 ## 強化學習
 
 * [周莫烦 YouTube : 什么是强化学习? (Reinforcement Learning)](https://www.youtube.com/watch?v=NVWBs7b3oGk&list=PLXO45tsB95cK7G-raBeTVjAoZHtJpiKh3) -- 共約 12 集，每集約5分鐘
