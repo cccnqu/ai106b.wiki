@@ -65,6 +65,7 @@
 3. Generator 接 Discriminator 形成一個兩倍大的網路，Generator 的輸出是一張圖片， Discriminator 的輸出是一個好壞值。
   * Generator 優化讓目前 Discriminator Dt() 所得到的分數值，優化完之後:
   * Discriminator 將正確影像輸出值設為 1，Generator 產生的影像輸出值設為 0，然後進行學習，之後產生下一輪的 Dt+1()。
+4. 整體來看，這仍然是一種迭代優化方法，和 EM 演算法很像！
 
 相關文件
 
