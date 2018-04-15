@@ -39,8 +39,9 @@
 
 ## GAN -- 生成對抗網路
 
+* [周莫烦:生成对抗网络 (GAN)](https://morvanzhou.github.io/tutorials/machine-learning/ML-intro/2-6-GAN/)
 * [李宏毅 -- GAN Lecture](https://www.youtube.com/watch?v=G0dZc-8yIjE&list=PLJV_el3uVTsMd2G9ZjcpJn1YfnM9wVOBf)
-  * 目前看到： https://youtu.be/G0dZc-8yIjE?t=27m47s
+  * 目前看完 [第一集](https://www.youtube.com/watch?v=G0dZc-8yIjE&list=PLJV_el3uVTsMd2G9ZjcpJn1YfnM9wVOBf)
 
 輸出入：
  
@@ -69,7 +70,7 @@
 
 相關文件
 
-* [周莫烦:生成对抗网络 (GAN)](https://morvanzhou.github.io/tutorials/machine-learning/ML-intro/2-6-GAN/)
+
 * Image-to-Image Demo -- https://affinelayer.com/pixsrv/
 * https://transcranial.github.io/keras-js/#/mnist-acgan
 * https://github.com/reiinakano/gan-playground
