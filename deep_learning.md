@@ -67,9 +67,9 @@
 實作:
 
 1. Generator : 每張圖片賦予一個 vector (先 learn a Auto-Encoder)，然後再開始 GAN 的學習。
-  * Learn a Auto-Encoder : 圖 1 => (Encoder) => vector => (Decoder) => 圖 2 (圖 2 要盡可能和圖 1 一樣) 
-  * 兩個字母 1 的向量 v1, v2, 一個左斜，一個右斜，但 0.5 v1 + 0.5 v2 並不會產生不傾斜的 1。
-  * 解決辦法可用 Variational Auto-Encoder，在訓練時就加入雜訊，訓練出容錯的 Encoder。
+    * Learn a Auto-Encoder : 圖 1 => (Encoder) => vector => (Decoder) => 圖 2 (圖 2 要盡可能和圖 1 一樣) 
+    * 兩個字母 1 的向量 v1, v2, 一個左斜，一個右斜，但 0.5 v1 + 0.5 v2 並不會產生不傾斜的 1。
+    * 解決辦法可用 Variational Auto-Encoder，在訓練時就加入雜訊，訓練出容錯的 Encoder。
 2. Discriminator : 只有好的圖片是不夠的，也要有《不夠好的圖片》。
   * Generator 用 random 產生的雜訊圖片，通常可以用來當第一版《不夠好的圖片》
   * Generator 用 x' = arg max_x D(x) 產生更好的 x' ，這些 x' 就成為第 k+1 版的《不夠好的圖片》
