@@ -39,7 +39,7 @@
 
 ## GAN -- 生成對抗網路
 
-實作注意：
+輸出入：
  
 1. Generator : 用 vector 產生樣本 (向量 => 圖片)
 2. Discriminator : 對樣本打分數 (圖片 => 數值)
@@ -48,6 +48,10 @@
 
 1. Generator : Bottom-Up
 2. Discriminator : Top-Down
+
+實作:
+
+1. Generator : 每張圖片隨機賦予一個 vector，然後再開始 GAN 的學習。
 
 
 * [李宏毅 -- GAN Lecture](https://www.youtube.com/watch?v=G0dZc-8yIjE&list=PLJV_el3uVTsMd2G9ZjcpJn1YfnM9wVOBf)
