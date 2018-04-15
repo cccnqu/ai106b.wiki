@@ -39,6 +39,9 @@
 
 ## GAN -- 生成對抗網路
 
+* [李宏毅 -- GAN Lecture](https://www.youtube.com/watch?v=G0dZc-8yIjE&list=PLJV_el3uVTsMd2G9ZjcpJn1YfnM9wVOBf)
+  * 目前看到： https://youtu.be/G0dZc-8yIjE?t=27m47s
+
 輸出入：
  
 1. Generator : 用 vector 產生樣本 (向量 => 圖片)
@@ -53,10 +56,10 @@
 
 1. Generator : 每張圖片賦予一個 vector (先 learn a Auto-Encoder)，然後再開始 GAN 的學習。
   * Learn a Auto-Encoder : 圖 1 => (Encoder) => vector => (Decoder) => 圖 2 (圖 2 要盡可能和圖 1 一樣) 
+  * 兩個字母 1 的向量 v1, v2, 一個左斜，一個右斜，但 0.5 v1 + 0.5 v2 並不會產生不傾斜的 1。
+  * 解決辦法可用 Variational Auto-Encoder，在訓練時就加入雜訊，訓練出容錯的 Encoder。
 
 
-* [李宏毅 -- GAN Lecture](https://www.youtube.com/watch?v=G0dZc-8yIjE&list=PLJV_el3uVTsMd2G9ZjcpJn1YfnM9wVOBf)
-  * 目前看到： https://youtu.be/G0dZc-8yIjE?t=27m47s
 * [周莫烦:生成对抗网络 (GAN)](https://morvanzhou.github.io/tutorials/machine-learning/ML-intro/2-6-GAN/)
 * Image-to-Image Demo -- https://affinelayer.com/pixsrv/
 * https://transcranial.github.io/keras-js/#/mnist-acgan
