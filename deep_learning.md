@@ -86,6 +86,7 @@
 * https://transcranial.github.io/keras-js/#/mnist-acgan
 * https://github.com/reiinakano/gan-playground
 * https://github.com/mattya/chainer-DCGAN
+* https://github.com/hindupuravinash/the-gan-zoo
 
 生成對抗網路 = 警察 vs. 偽造者
 
