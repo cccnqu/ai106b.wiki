@@ -4,3 +4,4 @@
 * 求解方程式 -- https://ccckmit.gitbooks.io/rlab/content/solveEquation.html
 * 疊代學習範例: a=b+c -- http://ccckmit.wikidot.com/ml:iteration1
 * 用十分鐘開始理解深度學習技術 (從 dnn.js 專案出發) -- https://www.slideshare.net/ccckmit/ss-69541278
+* 機器學習 -- https://mdbookspace.com/view/ai/chapter7.md
