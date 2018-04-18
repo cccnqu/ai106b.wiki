@@ -1,5 +1,9 @@
 # 主題：深度學習
 
+## 文章
+
+* [什麼是深度學習 -- 類神經網絡的卷土重來 (作者：李宏毅)](http://speech.ee.ntu.edu.tw/~tlkagk/document/Basic.pdf)
+
 ## 影片
 
 * [周莫烦 YouTube : 秒懂神经网络（系列）](https://www.youtube.com/watch?v=lAaCeiqE6CE&list=PLXO45tsB95cJ0U2DKySDmhRqQI9IaGxck) -- 共約 20 集，每集約5分鐘
