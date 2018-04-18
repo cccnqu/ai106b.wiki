@@ -2,7 +2,7 @@
 
 ## 文章
 
-* [什麼是深度學習 -- 類神經網絡的卷土重來 (作者：李宏毅)](http://speech.ee.ntu.edu.tw/~tlkagk/document/Basic.pdf)
+* [什麼是深度學習 -- 類神經網絡的卷土重來 (作者：李宏毅)](http://speech.ee.ntu.edu.tw/~tlkagk/document/Basic.pdf) (很棒的簡介文章！）
 
 ## 影片
 
