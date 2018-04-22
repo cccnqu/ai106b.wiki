@@ -8,4 +8,7 @@
 * [台大李宏毅的所有課程](http://speech.ee.ntu.edu.tw/~tlkagk/courses.html)
   * [李宏毅-機器學習課程](https://www.youtube.com/playlist?list=PLJV_el3uVTsPy9oCRY30oBPNLCo89yu49)
   * http://speech.ee.ntu.edu.tw/~tlkagk/courses_ML17_2.html
+* Ian Goodfellow 的深度學習經典教科書
+  * 中文版 -- https://github.com/exacity/deeplearningbook-chinese
+  * 英文版 -- http://www.deeplearningbook.org/
 
