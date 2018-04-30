@@ -6,6 +6,7 @@
 
 ## 強化學習
 
+* https://gym.openai.com/
 * [周莫烦 YouTube : 什么是强化学习? (Reinforcement Learning)](https://www.youtube.com/watch?v=NVWBs7b3oGk&list=PLXO45tsB95cK7G-raBeTVjAoZHtJpiKh3) -- 共約 12 集，每集約5分鐘
   * [强化学习方法汇总 (Reinforcement Learning)](https://www.youtube.com/watch?v=AINrxEjflaM&index=2&list=PLXO45tsB95cK7G-raBeTVjAoZHtJpiKh3)
   * 還有 Q-Learning, Sasa, DQN, ...
