@@ -18,11 +18,11 @@
 * http://mnemstudio.org/path-finding-q-learning-tutorial.htm
   * https://en.wikipedia.org/wiki/Q-learning
 
-Q-Learning : Off-Policy
+Q-Learning : Off-Policy (永遠選最近的一條路，即使那條路有很多危險)
 
 > q[s][a] = (1-rate) * q[s][a] + rate * (r + decay * argmax(q[s]))
 
-SASA : On-Policy
+SASA : On-Policy (會懂得躲避危險區域)
 
 > q[s][a] = (1-rate) * q[s][a] + rate * (r + decay * q[s1][a1])
 
