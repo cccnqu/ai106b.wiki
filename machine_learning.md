@@ -24,5 +24,5 @@ Q-Learning
 
 SASA
 
-> q[s][a] = (1-rate) * q[s][a] + rate * (r + decay * q[s2][a2])
+> q[s][a] = (1-rate) * q[s][a] + rate * (r + decay * q[s1][a1])
 
