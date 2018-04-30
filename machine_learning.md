@@ -11,3 +11,18 @@
   * [强化学习方法汇总 (Reinforcement Learning)](https://www.youtube.com/watch?v=AINrxEjflaM&index=2&list=PLXO45tsB95cK7G-raBeTVjAoZHtJpiKh3)
   * 還有 Q-Learning, Sasa, DQN, ...
 * [REINFORCEjs](https://cs.stanford.edu/people/karpathy/reinforcejs/gridworld_dp.html)
+
+
+## Q-Learning & SASA
+
+* http://mnemstudio.org/path-finding-q-learning-tutorial.htm
+  * https://en.wikipedia.org/wiki/Q-learning
+
+Q-Learning
+
+> q[s][a] = (1-rate) * q[s][a] + rate * (r + decay * argmax(q[s]))
+
+SASA
+
+> q[s][a] = (1-rate) * q[s][a] + rate * (r + decay * q[s2][a2])
+
