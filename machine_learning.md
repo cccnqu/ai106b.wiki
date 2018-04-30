@@ -26,3 +26,7 @@ SASA : On-Policy (會懂得躲避危險區域)
 
 > q[s][a] = (1-rate) * q[s][a] + rate * (r + decay * q[s1][a1])
 
+DQN (Deep Q Network)
+
+用神經網路來學習 q[s][a] 的值。
+
