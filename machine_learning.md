@@ -18,11 +18,11 @@
 * http://mnemstudio.org/path-finding-q-learning-tutorial.htm
   * https://en.wikipedia.org/wiki/Q-learning
 
-Q-Learning
+Q-Learning : Off-Policy
 
 > q[s][a] = (1-rate) * q[s][a] + rate * (r + decay * argmax(q[s]))
 
-SASA
+SASA : On-Policy
 
 > q[s][a] = (1-rate) * q[s][a] + rate * (r + decay * q[s1][a1])
 
