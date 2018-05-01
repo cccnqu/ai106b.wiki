@@ -3,7 +3,8 @@
 ## 教材
 
 * 陳鍾誠 -- https://mdbookspace.com/view/ai/
-* 周莫烦 -- https://www.youtube.com/user/MorvanZhou
+* 周莫烦 -- https://morvanzhou.github.io/
+  * https://www.youtube.com/user/MorvanZhou
   * [很好的機器學習課程](https://www.youtube.com/user/MorvanZhou/playlists)
 * [台大李宏毅的所有課程](http://speech.ee.ntu.edu.tw/~tlkagk/courses.html)
   * [李宏毅-機器學習課程](https://www.youtube.com/playlist?list=PLJV_el3uVTsPy9oCRY30oBPNLCo89yu49)
