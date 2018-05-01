@@ -11,3 +11,4 @@
 
 * Deep Fake -- https://www.youtube.com/watch?v=ttGUiwfTYvg
 * Tensorflow.js (Teachable Machine) -- https://www.youtube.com/watch?v=3BhkeY974Rg
+* Tensorflow.js (Performance RNN) -- https://magenta.tensorflow.org/demos/performance_rnn/index.html
