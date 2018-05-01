@@ -9,4 +9,5 @@
 
 ## 影片
 
-* https://www.youtube.com/watch?v=ttGUiwfTYvg
+* Deep Fake -- https://www.youtube.com/watch?v=ttGUiwfTYvg
+* Tensorflow.js (Teachable Machine) -- https://www.youtube.com/watch?v=3BhkeY974Rg
