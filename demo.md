@@ -26,7 +26,7 @@
 * DeepMind --
   * Google DeepMind's Deep Q-learning playing Atari Breakout -- https://youtu.be/V1eYniJ0Rnk?t=25s
   * StarCraft II 'mini games' for AI research -- https://www.youtube.com/watch?v=6L448yg0Sm0&list=PLqYmG7hTraZDSo1O3krCnVK1BDSLvj_aR
-  * DeepMind Control Suite -- https://www.youtube.com/watch?v=rAai4QzcYbs
+  * DeepMind Control Suite -- https://www.youtube.com/watch?v=rAai4QzcYbs (讚）
 * Tensorflow.js (Teachable Machine) -- https://www.youtube.com/watch?v=3BhkeY974Rg
 * Tensorflow.js (Performance RNN) -- https://magenta.tensorflow.org/demos/performance_rnn/index.html
 * Tensorflow.js (WEBCAM CONTROLLER PC Man) -- https://youtu.be/YB-kfeNIPCE?t=15m39s
