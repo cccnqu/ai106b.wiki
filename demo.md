@@ -2,6 +2,8 @@
 
 ## 網站
 
+* https://phillipi.github.io/pix2pix/
+  * https://affinelayer.com/pixsrv/
 * https://experiments.withgoogle.com/ai
   * https://www.autodraw.com/ （讚）
   * https://quickdraw.withgoogle.com/ （讚）
@@ -22,6 +24,8 @@
 
 * Two minite papers -- https://www.youtube.com/user/keeroyz/videos?shelf_id=2&view=0&sort=p
   * Deep Neural Network Learns Van Gogh's Art -- https://www.youtube.com/watch?v=-R9bJGNHltQ
+  * Image Editing with Generative Adversarial Networks -- https://youtu.be/pqkpIfu36Os?t=2m47s
+  * AI Creates Facial Animation From Audio -- https://www.youtube.com/watch?v=ZtP3gl_2kBM (讚）
 * Deep Fake -- https://www.youtube.com/watch?v=ttGUiwfTYvg
 * Research at NVIDIA: AI Reconstructs Photos with Realistic Results -- https://www.youtube.com/watch?v=gg0F5JjKmhA
 * DeepMind --
