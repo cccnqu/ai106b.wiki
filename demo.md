@@ -9,6 +9,7 @@
 * https://github.com/wagenaartje/neataptic
   * https://jsfiddle.net/9t2787k5/3/
 * https://cs.stanford.edu/people/karpathy/deepimagesent/generationdemo/
+  * https://cs.stanford.edu/people/karpathy/neuraltalk2/demo.html
 
 ## 影片
 
