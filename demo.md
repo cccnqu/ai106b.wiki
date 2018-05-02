@@ -5,6 +5,7 @@
 * https://experiments.withgoogle.com/ai
   * https://www.autodraw.com/
   * https://quickdraw.withgoogle.com/
+  * https://experiments.withgoogle.com/ai/ai-duet/view/
 * https://cs.stanford.edu/people/karpathy/convnetjs/index.html
 * https://transcranial.github.io/keras-js/
 * https://js.tensorflow.org/
