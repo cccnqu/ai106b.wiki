@@ -8,6 +8,7 @@
 * https://github.com/reiinakano/gan-playground
 * https://github.com/wagenaartje/neataptic
   * https://jsfiddle.net/9t2787k5/3/
+* https://cs.stanford.edu/people/karpathy/deepimagesent/generationdemo/
 
 ## 影片
 
