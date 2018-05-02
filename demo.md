@@ -6,6 +6,8 @@
 * https://transcranial.github.io/keras-js/
 * https://js.tensorflow.org/
 * https://github.com/reiinakano/gan-playground
+* https://github.com/wagenaartje/neataptic
+  * https://jsfiddle.net/9t2787k5/3/
 
 ## 影片
 
