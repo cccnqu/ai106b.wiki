@@ -3,8 +3,8 @@
 ## 網站
 
 * https://experiments.withgoogle.com/ai
-  * https://www.autodraw.com/
-  * https://quickdraw.withgoogle.com/
+  * https://www.autodraw.com/ （讚）
+  * https://quickdraw.withgoogle.com/ （讚）
   * https://experiments.withgoogle.com/ai/ai-duet/view/
   * https://thing-translator.appspot.com/
 * https://cs.stanford.edu/people/karpathy/convnetjs/index.html
