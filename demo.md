@@ -21,6 +21,7 @@
 ## 影片
 
 * Two minite papers -- https://www.youtube.com/user/keeroyz/videos?shelf_id=2&view=0&sort=p
+  * Deep Neural Network Learns Van Gogh's Art -- https://www.youtube.com/watch?v=-R9bJGNHltQ
 * Deep Fake -- https://www.youtube.com/watch?v=ttGUiwfTYvg
 * Research at NVIDIA: AI Reconstructs Photos with Realistic Results -- https://www.youtube.com/watch?v=gg0F5JjKmhA
 * DeepMind --
