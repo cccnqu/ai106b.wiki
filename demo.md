@@ -9,7 +9,6 @@
   * https://thing-translator.appspot.com/
   * https://experiments.withgoogle.com/ai/visualizing-high-dimensional-space (影片讚）
   * https://magenta.tensorflow.org/sketch-rnn-demo (影片讚）
- 
 * https://cs.stanford.edu/people/karpathy/convnetjs/index.html
 * https://transcranial.github.io/keras-js/
 * https://js.tensorflow.org/
@@ -27,6 +26,7 @@
   * Google DeepMind's Deep Q-learning playing Atari Breakout -- https://youtu.be/V1eYniJ0Rnk?t=25s
   * StarCraft II 'mini games' for AI research -- https://www.youtube.com/watch?v=6L448yg0Sm0&list=PLqYmG7hTraZDSo1O3krCnVK1BDSLvj_aR
   * DeepMind Control Suite -- https://www.youtube.com/watch?v=rAai4QzcYbs (讚）
+* Recurrent Neural Network Writes Music and Shakespeare Novels -- https://www.youtube.com/watch?v=Jkkjy7dVdaY
 * Tensorflow.js (Teachable Machine) -- https://www.youtube.com/watch?v=3BhkeY974Rg
 * Tensorflow.js (Performance RNN) -- https://magenta.tensorflow.org/demos/performance_rnn/index.html
 * Tensorflow.js (WEBCAM CONTROLLER PC Man) -- https://youtu.be/YB-kfeNIPCE?t=15m39s
