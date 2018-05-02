@@ -7,6 +7,7 @@
   * https://quickdraw.withgoogle.com/ （讚）
   * https://experiments.withgoogle.com/ai/ai-duet/view/
   * https://thing-translator.appspot.com/
+  * https://experiments.withgoogle.com/ai/visualizing-high-dimensional-space (影片讚）
 * https://cs.stanford.edu/people/karpathy/convnetjs/index.html
 * https://transcranial.github.io/keras-js/
 * https://js.tensorflow.org/
