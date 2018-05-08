@@ -2,7 +2,7 @@
 
 ## 網站
 
-* https://phillipi.github.io/pix2pix/
+* https://phillipi.github.io/pix2pix/ (中段有影片）
   * https://affinelayer.com/pixsrv/
 * https://experiments.withgoogle.com/ai
   * https://www.autodraw.com/ （讚）
