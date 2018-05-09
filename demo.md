@@ -21,7 +21,7 @@
   * https://quickdraw.withgoogle.com/ （讚,chrome 須更新）
   * https://experiments.withgoogle.com/ai/ai-duet/view/
   * https://thing-translator.appspot.com/
-  * https://experiments.withgoogle.com/ai/visualizing-high-dimensional-space (影片讚）
+  * https://experiments.withgoogle.com/ai/visualizing-high-dimensional-space (影片讚）
   * https://magenta.tensorflow.org/sketch-rnn-demo (影片讚）
 * https://js.tensorflow.org/
 * https://github.com/reiinakano/gan-playground
