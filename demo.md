@@ -24,9 +24,9 @@
   * https://experiments.withgoogle.com/ai/visualizing-high-dimensional-space (影片讚）
   * https://magenta.tensorflow.org/sketch-rnn-demo (影片讚）
 * https://js.tensorflow.org/
-  * Tensorflow.js (Teachable Machine) -- https://www.youtube.com/watch?v=3BhkeY974Rg
+  * Tensorflow.js (Teachable Machine) -- https://www.youtube.com/watch?v=3BhkeY974Rg  (讚）
   * Tensorflow.js (Performance RNN) -- https://magenta.tensorflow.org/demos/performance_rnn/index.html
-  * Tensorflow.js (WEBCAM CONTROLLER PC Man) -- https://youtu.be/YB-kfeNIPCE?t=15m39s
+  * Tensorflow.js (WEBCAM CONTROLLER PC Man) -- https://youtu.be/YB-kfeNIPCE?t=15m39s (讚）
   * Machine Learning in JavaScript (TensorFlow Dev Summit 2018) -- https://www.youtube.com/watch?v=YB-kfeNIPCE&t=799s
 * https://github.com/reiinakano/gan-playground
 * https://github.com/wagenaartje/neataptic
