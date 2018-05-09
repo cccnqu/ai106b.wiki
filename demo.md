@@ -5,7 +5,7 @@
 * https://phillipi.github.io/pix2pix/ (中段有影片）
   * https://affinelayer.com/pixsrv/
 * https://experiments.withgoogle.com/ai
-  * https://www.autodraw.com/ （讚）
+  * https://www.autodraw.com/ （讚,mac chrome 不行）
   * https://quickdraw.withgoogle.com/ （讚）
   * https://experiments.withgoogle.com/ai/ai-duet/view/
   * https://thing-translator.appspot.com/
