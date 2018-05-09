@@ -6,7 +6,7 @@
   * https://affinelayer.com/pixsrv/
 * https://experiments.withgoogle.com/ai
   * https://www.autodraw.com/ （讚,mac chrome 不行）
-  * https://quickdraw.withgoogle.com/ （讚）
+  * https://quickdraw.withgoogle.com/ （讚,mac chrome 不行）
   * https://experiments.withgoogle.com/ai/ai-duet/view/
   * https://thing-translator.appspot.com/
   * https://experiments.withgoogle.com/ai/visualizing-high-dimensional-space (影片讚）
