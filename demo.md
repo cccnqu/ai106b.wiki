@@ -13,6 +13,7 @@
   * https://transcranial.github.io/keras-js/#/mnist-vae (數字自編碼器 -- 空間任意探索移動）
   * https://transcranial.github.io/keras-js/#/mnist-acgan （數字自動產生不同寫法）
   * https://transcranial.github.io/keras-js/#/resnet50 (物體辨識）
+  * https://transcranial.github.io/keras-js/#/image-super-resolution (強化影像）
 * https://phillipi.github.io/pix2pix/ (中段有影片）
   * https://affinelayer.com/pixsrv/
 * https://experiments.withgoogle.com/ai
