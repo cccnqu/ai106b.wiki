@@ -2,7 +2,7 @@
 
 ## Gomoku 五子棋
 
-* https://github.com/doodlewind/gomoku (OK!可執行, javascript）
+* https://github.com/doodlewind/gomoku (OK!可執行, javascript, 有用 min-max+alpha-beta cut）
 
 ## AlphaGo
 
