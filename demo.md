@@ -2,9 +2,6 @@
 
 ## 網站
 
-* Google IO 2018
-  * 語音助理幫忙訂理髮師 -- https://youtu.be/t_cYtPKOpNI?t=1h25m35s
-  * 搭配這個一起看 -- https://www.youtube.com/watch?v=ZtP3gl_2kBM
 * https://cs.stanford.edu/people/karpathy/convnetjs/index.html (讚）
   * https://cs.stanford.edu/people/karpathy/convnetjs/demo/mnist.html （數字辨識）
   * https://cs.stanford.edu/people/karpathy/convnetjs/demo/cifar10.html (10種物體辨識）
@@ -39,6 +36,9 @@
 
 ## 影片
 
+* Google IO 2018
+  * 語音助理幫忙訂理髮師 -- https://youtu.be/t_cYtPKOpNI?t=1h25m35s
+  * 搭配這個一起看 -- https://www.youtube.com/watch?v=ZtP3gl_2kBM
 * Two minite papers -- https://www.youtube.com/user/keeroyz/videos?shelf_id=2&view=0&sort=p
   * Deep Neural Network Learns Van Gogh's Art -- https://www.youtube.com/watch?v=-R9bJGNHltQ
   * Image Editing with Generative Adversarial Networks -- https://youtu.be/pqkpIfu36Os?t=2m47s
