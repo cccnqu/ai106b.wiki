@@ -2,6 +2,17 @@
 
 ## 網站
 
+* https://cs.stanford.edu/people/karpathy/convnetjs/index.html (讚）
+  * https://cs.stanford.edu/people/karpathy/convnetjs/demo/mnist.html （數字辨識）
+  * https://cs.stanford.edu/people/karpathy/convnetjs/demo/cifar10.html (10種物體辨識）
+  * https://cs.stanford.edu/people/karpathy/convnetjs/demo/autoencoder.html (數字自編碼器訓練過程）
+  * https://cs.stanford.edu/people/karpathy/convnetjs/demo/image_regression.html （影像自編碼器）
+  * https://cs.stanford.edu/people/karpathy/convnetjs/demo/rldemo.html (強化學習）
+* https://transcranial.github.io/keras-js/
+  * https://transcranial.github.io/keras-js/#/mnist-cnn （數字辨識）
+  * https://transcranial.github.io/keras-js/#/mnist-vae (數字自編碼器 -- 空間任意探索移動）
+  * https://transcranial.github.io/keras-js/#/mnist-acgan （數字自動產生不同寫法）
+  * https://transcranial.github.io/keras-js/#/resnet50 (物體辨識）
 * https://phillipi.github.io/pix2pix/ (中段有影片）
   * https://affinelayer.com/pixsrv/
 * https://experiments.withgoogle.com/ai
@@ -11,8 +22,6 @@
   * https://thing-translator.appspot.com/
   * https://experiments.withgoogle.com/ai/visualizing-high-dimensional-space (影片讚）
   * https://magenta.tensorflow.org/sketch-rnn-demo (影片讚）
-* https://cs.stanford.edu/people/karpathy/convnetjs/index.html
-* https://transcranial.github.io/keras-js/
 * https://js.tensorflow.org/
 * https://github.com/reiinakano/gan-playground
 * https://github.com/wagenaartje/neataptic
