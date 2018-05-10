@@ -41,11 +41,11 @@
   * 搭配這個一起看 -- https://www.youtube.com/watch?v=ZtP3gl_2kBM
 * Two minite papers -- https://www.youtube.com/user/keeroyz/videos?shelf_id=2&view=0&sort=p
   * Deep Neural Network Learns Van Gogh's Art -- https://www.youtube.com/watch?v=-R9bJGNHltQ
-  * Image Editing with Generative Adversarial Networks -- https://youtu.be/pqkpIfu36Os?t=2m47s
   * AI Creates Facial Animation From Audio -- https://www.youtube.com/watch?v=ZtP3gl_2kBM (讚）
-  * AI Learns To Create User Interfaces (pix2code) -- https://www.youtube.com/watch?v=Fevg4aowNyc
   * Recurrent Neural Network Writes Sentences About Images -- https://www.youtube.com/watch?v=e-WB4lfg30M (讚）
   * Digital Creatures Learn To Walk -- https://www.youtube.com/watch?v=kQ2bqz3HPJE (讚）
+  * Image Editing with Generative Adversarial Networks -- https://youtu.be/pqkpIfu36Os?t=2m47s
+  * AI Learns To Create User Interfaces (pix2code) -- https://www.youtube.com/watch?v=Fevg4aowNyc
 * Deep Fake -- https://www.youtube.com/watch?v=ttGUiwfTYvg
 * Research at NVIDIA: AI Reconstructs Photos with Realistic Results -- https://www.youtube.com/watch?v=gg0F5JjKmhA
 * DeepMind --
