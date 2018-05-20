@@ -8,6 +8,7 @@
 * [Evolving Genetic Virtual Creatures](https://softologyblog.wordpress.com/2017/03/15/evolving-genetic-virtual-creatures/)
 * [Evolved Virtual Creatures](http://www.karlsims.com/evolved-virtual-creatures.html)
 * http://robohub.org/evolved-virtual-creatures-as-content/ (讚!)
+  * https://arxiv.org/pdf/1510.07957.pdf
 
 ## JavaScript
 
