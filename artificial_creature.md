@@ -8,6 +8,7 @@
 
 ## JavaScript
 
+* https://github.com/devill/evolution-js
 * https://github.com/schteppe/ammo.js-demos
 * http://maximecb.github.io/Gradient/
 
