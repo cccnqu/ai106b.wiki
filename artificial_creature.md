@@ -5,6 +5,7 @@
 * [Google DeepMind AI Does Parkour - Producing flexible behaviours in simulated environments](https://www.youtube.com/watch?v=g59nSURxYgk)
 * [Evolving Virtual Creatures (PDF)](http://www.karlsims.com/papers/siggraph94.pdf)
   * [Evolving 3D Morphology and Behavior by Competition](http://www.karlsims.com/papers/alife94.pdf)
+* [Evolving Genetic Virtual Creatures](https://softologyblog.wordpress.com/2017/03/15/evolving-genetic-virtual-creatures/)
 
 ## JavaScript
 
