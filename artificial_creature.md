@@ -9,10 +9,12 @@
 * [Evolved Virtual Creatures](http://www.karlsims.com/evolved-virtual-creatures.html)
 * http://robohub.org/evolved-virtual-creatures-as-content/ (讚!)
   * https://arxiv.org/pdf/1510.07957.pdf
+* http://keithwiley.com/artificialLife.shtml
 
 ## JavaScript
 
 * http://rednuht.org/genetic_walkers/ (讚!)
+* http://jimallanson.github.io/lifejs/
 * https://github.com/devill/evolution-js
 * https://github.com/schteppe/ammo.js-demos
 * http://maximecb.github.io/Gradient/
