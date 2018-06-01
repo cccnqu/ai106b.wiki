@@ -11,6 +11,7 @@
 
 ## 機器翻譯
 
+* https://github.com/tensorflow/nmt
 * https://translator.microsoft.com/neural/
   * [機翻大突破！微軟中英新聞翻譯達人類水平](https://www.inside.com.tw/2018/03/15/microsoft-ai-can-translate-chinese-as-well-as-a-human) (這標題太誇張了 ...)
   * https://www.facebook.com/ccckmit/posts/10156016459376893
