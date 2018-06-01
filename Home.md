@@ -12,6 +12,7 @@
 * Ian Goodfellow 的深度學習經典教科書
   * 中文版 -- https://github.com/exacity/deeplearningbook-chinese (目前看到 5.6.1)
   * 英文版 -- http://www.deeplearningbook.org/
+* http://www.fast.ai/
 * 3Blue1Brown
   * https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi
 
