@@ -16,4 +16,5 @@
   * http://course.fast.ai/
 * 3Blue1Brown
   * https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi
+* [Gitbook: 数据挖掘十大算法详解](https://wizardforcel.gitbooks.io/dm-algo-top10/content/)
 
