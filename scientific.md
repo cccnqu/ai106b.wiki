@@ -8,3 +8,4 @@
   * Gibbs 演算法 -- https://mdbookspace.com/view/ai/gibbs.md
   * （較難）Metropolis-Hasting 演算法 -- https://mdbookspace.com/view/ai/metropolis.md
   * （較難）EM 演算法的一個範例 -- https://mdbookspace.com/view/ai/EM_example1.md
+* [維基百科:格蘭傑因果關係](https://zh.wikipedia.org/wiki/%E6%A0%BC%E8%98%AD%E5%82%91%E5%9B%A0%E6%9E%9C%E9%97%9C%E4%BF%82)
