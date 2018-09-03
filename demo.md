@@ -46,6 +46,7 @@
   * Digital Creatures Learn To Walk -- https://www.youtube.com/watch?v=kQ2bqz3HPJE (讚）
   * Image Editing with Generative Adversarial Networks -- https://youtu.be/pqkpIfu36Os?t=2m47s
   * AI Learns To Create User Interfaces (pix2code) -- https://www.youtube.com/watch?v=Fevg4aowNyc
+  * (翻譯) 人工智慧降噪：Learning to See in the Dark 中文字幕 -- https://www.youtube.com/watch?v=6Y4WGKNbwGI&feature=youtu.be
 * Deep Fake -- https://www.youtube.com/watch?v=ttGUiwfTYvg
 * Research at NVIDIA: AI Reconstructs Photos with Realistic Results -- https://www.youtube.com/watch?v=gg0F5JjKmhA
 * DeepMind --
