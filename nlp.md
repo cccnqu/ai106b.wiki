@@ -13,6 +13,8 @@
 
 * xdite -- https://github.com/xdite/tx_translate
   * https://www.facebook.com/xdite/posts/10156822573383552
+  * https://www.facebook.com/xdite/posts/10156822189603552
+  * https://www.facebook.com/xdite/posts/10156829529713552
 * https://github.com/tensorflow/nmt
 * https://translator.microsoft.com/neural/
   * [機翻大突破！微軟中英新聞翻譯達人類水平](https://www.inside.com.tw/2018/03/15/microsoft-ai-can-translate-chinese-as-well-as-a-human) (這標題太誇張了 ...)
