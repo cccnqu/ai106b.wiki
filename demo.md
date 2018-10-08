@@ -36,6 +36,7 @@
 
 ## 影片
 
+* [特斯拉眼中的世界：線條、區塊與座標，這才是自駕車「看見」的真相](https://buzzorange.com/techorange/2018/10/05/how-a-tesla-car-really-see-the-world/)
 * Google IO 2018
   * 語音助理幫忙訂理髮師 -- https://youtu.be/t_cYtPKOpNI?t=1h25m35s
   * 搭配這個一起看 -- https://www.youtube.com/watch?v=ZtP3gl_2kBM
